@@ -1,0 +1,12 @@
+[
+  {"name": "Rahim Uddin",    "department": "Computer Science",       "email": "rahim.uddin@example.com"},
+  {"name": "Ayesha Khan",    "department": "Business",               "email": "ayesha.khan@example.com"},
+  {"name": "Tanvir Ahmed",   "department": "Electrical Engineering", "email": "tanvir.ahmed@example.com"},
+  {"name": "Nusrat Jahan",   "department": "Architecture",           "email": "nusrat.jahan@example.com"},
+  {"name": "Rafiq Hasan",    "department": "Computer Science",       "email": "rafiq.hasan@example.com"},
+  {"name": "Sadia Rahman",   "department": "Business",               "email": "sadia.rahman@example.com"},
+  {"name": "Imran Hossain",  "department": "Electrical Engineering", "email": "imran.hossain@example.com"},
+  {"name": "Farhana Akter",  "department": "Computer Science",       "email": "farhana.akter@example.com"},
+  {"name": "Mahmud Karim",   "department": "Architecture",           "email": "mahmud.karim@example.com"},
+  {"name": "Rima Sultana",   "department": "Business",               "email": "rima.sultana@example.com"}
+]
